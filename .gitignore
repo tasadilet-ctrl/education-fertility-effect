@@ -1,0 +1,5 @@
+.DS_Store
+
+# IPUMS microdata — not redistributed per IPUMS terms of use, see README
+usa_00003.dta
+usa_cleaned.dta

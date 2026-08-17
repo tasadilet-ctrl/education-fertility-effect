@@ -1,0 +1,7 @@
+Group8-2.pdf - is the project
+
+usa_00003.dta - is the raw dataset
+
+usa_cleaned.dta - is the cleaned dataset
+
+00003dofile.do - is the do file that was applied to the raw dataset
